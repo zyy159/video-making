@@ -1,0 +1,80 @@
+[Opening – 0:00–0:15]
+At HSBC, data is one of our strongest assets.
+
+But turning data into value can still be slow, fragmented and complex.
+That’s why we’re developing Data Platform as a Service — Data PaaS: a scalable, governed platform experience designed to help teams build and deliver data products more efficiently.
+
+[images/01_portal_hero_overview.png]
+
+[Title card]
+HSBC Data PaaS
+Build faster. Govern better. Scale with confidence.
+
+[The opportunity – 0:15–0:45]
+Today, teams can spend too much time on platform setup, access requests, environment onboarding and repeated integration work.
+
+Different teams may solve similar problems in different ways, creating duplication, inconsistent controls and longer delivery timelines.
+
+Data PaaS addresses this by providing shared, reusable patterns for onboarding, data delivery, operations and governance.
+
+The result is a more consistent route from platform access to trusted data asset.
+
+[images/02_why_data_paas_comparison.png]
+
+[What Data PaaS is – 0:45–1:20]
+Data PaaS is a service layer that helps teams onboard once and build many times using standardised patterns.
+
+It brings together capabilities across tenant onboarding, execution, monitoring, publishing and governance. Data PaaS has started aligning with the UKDP MVP use case, while discovery sessions have helped the team build a clearer understanding of broader enterprise platform objectives.
+
+[images/03_platform_capabilities_lifecycle.png]
+[images/04_how_it_works_five_steps.png]
+[images/05_product_preview_workspace.png]
+
+The platform is being developed around a modern, open data lakehouse architecture. This combines Apache Iceberg as the table format, Polaris as a centralised catalogue, and processing engines such as Apache Spark and Trino, backed by S3 Storage, with integration to BigQuery.
+
+[images/06_open_lakehouse_architecture.png]
+[images/07_architecture_and_governance.png]
+
+This vendor-neutral foundation is designed to support flexibility, scalability and future platform growth.
+
+Instead of building the plumbing from scratch, teams can focus on delivering high-quality data products and business outcomes.
+
+[Progress and user journey – 1:20–2:00]
+As of 2026, the Data PaaS team has successfully demonstrated the end-to-end service flow.
+
+The programme has also continued to strengthen its governance processes, design review mechanisms, operating model, costing framework and onboarding approach.
+
+With Data PaaS, users will be able to:
+
+onboard through a guided experience with role-based controls;
+discover datasets and pipelines with relevant metadata;
+create and deploy pipelines through standardised workflows;
+monitor execution and operational health;
+view data quality status and outcomes; and
+publish outputs for trusted downstream consumption.
+This creates a consistent delivery path from onboarding to operations, with governance integrated throughout.
+
+[Benefits and business value – 2:00–2:35]
+For delivery teams, reusable patterns can reduce repeated setup and integration work. For engineering and operations teams, visibility into pipeline runs, issues, resource use and costs helps them understand what is happening and where attention is needed.
+
+For governance teams, access and approval controls are part of the journey — not an afterthought.
+
+For leadership, the target platform outcome is a 25% overall reduction in total cost, including an expected 10% reduction in hardware consumption and 25% reduction in storage, subject to demand and delivery assumptions.
+
+By combining reusable controls, automation and scalable onboarding patterns, Data PaaS is designed to support future tenant growth and operational scaling.
+
+Less repeated effort. Clearer operations. Governance from the start.
+
+[images/08_operations_overview_dashboard.png]
+[images/09_tenant_onboarding_wizard.png]
+[images/10_dataset_catalog_quality_hub.png]
+
+[Roadmap and close – 2:35–3:00]
+The phased rollout begins with MVP capabilities and priority use cases, supported by the lakehouse foundation and tenant onboarding activities already under way.
+
+The next phases will expand the platform through additional integrations, markets and advanced capabilities.
+
+Data PaaS is more than a platform initiative. It’s a new way of delivering trusted data products at scale across HSBC.
+
+Data PaaS
+Standardised by design. Scalable by default. Ready for what’s next.
